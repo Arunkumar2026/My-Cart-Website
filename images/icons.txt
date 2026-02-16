@@ -1,0 +1,14 @@
+CDN :- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+HAMBURGER MENU :- <i class="fa-solid fa-bars"></i>
+
+TWITTER :- <i class="fa-brands fa-x-twitter"></i>
+
+FACEBOOK :- <i class="fa-brands fa-facebook-f"></i>
+
+INSTAGRAM :- <i class="fa-brands fa-instagram"></i>
+
+WHAT'S UP :- <i class="fa-brands fa-whatsapp"></i>
+
+LOCATION :- <i class="fa-solid fa-location-arrow"></i>
