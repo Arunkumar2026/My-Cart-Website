@@ -65,7 +65,11 @@ button{
     font-size: 18px;
     color: var(--gray);
 }
-
+.hamburger{
+   display: none;
+   font-size: 24px;
+   cursor: pointer;
+}
 
 /* hero section  */
 #hero{
@@ -245,6 +249,23 @@ button{
 
 
 @media (max-width: 477px){
+   .nav-links{
+      position: absolute;
+      top: 70px;
+      right: 0;
+      background: black;
+      color: #fff;
+      flex-direction: column;
+      width: 250px;
+      padding: 15px 20px;
+      display: none;
+   }
+   .nav-links.active{
+      display: flex;
+   }
+   .hamburger{
+      display: block;
+   }
    #hero{
       padding: 20px;
       margin: 75px 0 0 0;
@@ -262,6 +283,10 @@ button{
    #products .cart{
       width: 100%;
       padding: 0;
+   }
+   
+   #navbar h3 a{
+      margin: 0 0 0 15px;
    }
 
 }
