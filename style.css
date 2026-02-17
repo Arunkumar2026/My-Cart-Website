@@ -16,6 +16,19 @@
     --para:  rgb(96, 107, 107);
 }
 
+button{
+   border: none;
+   background: #222;
+   padding: 8px;
+   margin: 5px 0;
+   border-radius: 5px;
+   font-size: 15px;
+   color: var(--heading);
+   transition: transform 0.3s ease-in-out;
+}
+
+
+
 
 /* navbar */
 #navbar{
@@ -87,6 +100,7 @@
  #products{
     margin-top: 4rem;
     height: 80vh;
+    margin-bottom: 3rem;
     
     /* width: 100%; */
  }
@@ -109,7 +123,7 @@
     margin-top: 2rem;
  }
  #products .cart{
-    height: auto;
+    height: 50%;
     width: 17%;
     border: 2px solid black;
     border-radius: 12px;
@@ -135,6 +149,58 @@
     font-size: 1.5rem;
     padding: 5px 0;
 }
-.cart div button{
-    
+.cart div button:hover{
+    transform: scale(1.1);
+    background: var(--gray);
+    cursor: pointer;
+}
+
+/* footer */
+#footer{
+   margin-top: 6rem;
+   margin-bottom: 4rem;
+}
+
+#footer h2{
+   font-size: 2.5rem;
+   color: var(--heading);
+   font-weight: 700;
+   margin: 0 0 10px 1em;
+}
+#footer .icons{
+   display: flex;
+   font-size: 20px;
+   gap: 15px;
+   margin-left: 2.6rem;
+}
+#footer .icons a{
+   color: var(--gray);
+   cursor: pointer;
+   transition: transform 0.2s ease-in;
+}
+#footer .icons a:hover{
+   transform: scale(1.2);
+   color: var(--heading);
+}
+#footer .footeraddress{
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+   font-size: 20px;
+   color: var(--gray);
+   margin-left: 2em;
+   margin-bottom: 4rem;
+   margin-top: 1.2em;
+}
+
+#footer hr{
+   height: 4px;
+   background: var(--gray);
+   width: 90%;
+   margin: 0 auto;
+}
+
+#footer > p{
+   text-align: center;
+   margin: 2rem 0 0 0;
 }
