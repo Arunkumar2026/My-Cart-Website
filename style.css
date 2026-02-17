@@ -99,7 +99,7 @@ button{
  /* products section */
  #products{
     margin-top: 4rem;
-    height: 80vh;
+    /* height: 80vh; */
     margin-bottom: 3rem;
     
     /* width: 100%; */
@@ -203,4 +203,65 @@ button{
 #footer > p{
    text-align: center;
    margin: 2rem 0 0 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* responsiveness */
+
+
+@media (max-width: 799px){
+   #hero{
+      /* background-position: center center; */
+      background-position: top;
+      height: 60vh;
+      padding: 10px;
+      /* background-size: contain; */
+   }
+   .products{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: flex-start;
+      padding: 0 0 0 30px;
+   }
+   #products .cart{
+      width: 45%;
+   }
+
+}
+
+
+
+@media (max-width: 477px){
+   #hero{
+      padding: 20px;
+      margin: 75px 0 0 0;
+      background-position: center center;
+   }
+   #hero h1{
+      font-size: 2.1rem;
+   }
+   #hero p{
+      font-size: 1.5rem;
+   }
+   .products{
+      padding: 15px;
+   }
+   #products .cart{
+      width: 100%;
+      padding: 0;
+   }
+
 }
